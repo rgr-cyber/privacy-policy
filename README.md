@@ -7,8 +7,8 @@
 ## Privacy Policy
 * **No Account or Data Collection:** Neither *Speak Life* nor *Bible Scripture Trivia* requires sign-up, login, or an account. We do not collect, transmit, sell, or share any personal information.
 * **Local Storage Only:** Any saved devotions, reflections, preferences, or trivia scores are stored locally on your device using standard browser/app storage and are never sent to our servers.
-* **No Ads or Tracking:** Both apps operate with zero third-party advertising networks, analytics, or tracking tools.
-* **External Links:** The apps may include external links (such as to an Etsy shop created by the app developer or an optional feedback form). Tapping an external link opens outside the app and takes you to a third-party website governed by that site's own privacy policy and terms.
+* **No Third-Party Ads or Tracking:** Both apps operate with zero third-party advertising networks, pop-up ads, analytics, or tracking tools inside the apps. Links to the creator's own Etsy shop are clearly labeled as self-promotion and open externally outside the app.
+* * **External Links:** The apps may include external links (such as to an Etsy shop created by the app developer or an optional feedback form). Tapping an external link opens outside the app and takes you to a third-party website governed by that site's own privacy policy and terms.
 * **Children's Privacy:** Because we do not collect any personal information from users of any age, we do not knowingly collect data from children under 13.
 * **Contact:** For questions about this policy, email **rr.appsupport@gmail.com**.
 
